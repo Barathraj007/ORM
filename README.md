@@ -58,3 +58,5 @@ class Zomato(models.Model):
         return str(self.phonenumber)
 ```
 # OUTPUT
+
+![alt text](image-1.png)
